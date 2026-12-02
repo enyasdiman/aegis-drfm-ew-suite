@@ -83,3 +83,13 @@ powershell -ExecutionPolicy Bypass -File .\scripts\setup_cpp_hil.ps1
 
 ## Detaylı Mühendislik Raporu
 Tüm modüllerin mimari gerekçeleri, fiziksel/matematiksel denklemleri ve doğrulama tabloları için bkz: [docs/MASTER_PROJECT_REPORT.md](docs/MASTER_PROJECT_REPORT.md).
+
+---
+
+## Yasal ve Akademik Kullanım Beyanı (Academic & Regulatory Disclaimer)
+
+Bu yazılım ve donanım tanımlama modelleri **yalnızca akademik araştırma, sinyal işleme algoritmalarının matematiksel doğrulaması ve kapalı devre laboratuvar (kablolu/zayıflatıcılı) testleri** amacıyla geliştirilmiştir. Açık radyo frekans (RF) spektrumunda yetkisiz yayın, karıştırma (jamming) veya aldatma yapılması ulusal ve uluslararası spektrum düzenlemelerine (BTK / 5809 sayılı Elektronik Haberleşme Kanunu, FCC, ETSI) aykırıdır; tüm yasal sorumluluk kullanıcıya aittir.
+
+## Lisans
+
+Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır (`Copyright (c) 2026 Eda Nur Yasdıman`).
